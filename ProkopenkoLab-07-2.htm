@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Лабораторна робота №7 — Самостійне завдання 1</title>
+</head>
+<body bgcolor="#F9F9F9">
+    <h2>Самостійне завдання 1. Форма реєстрації учасника IT-конкурсу з використанням усіх вивчених елементів форм</h2>
+
+    <form action="ProkopenkoLab-07-5.htm" target="_blank">
+        <table border="1" cellpadding="8" cellspacing="0" bgcolor="#FFFFFF">
+            <tr>
+                <td><b>Логін користувача (TEXT):</b></td>
+                <td><input type="text" name="login" size="30" maxlength="25" value="Maze5165"></td>
+            </tr>
+            <tr>
+                <td><b>Пароль доступу (PASSWORD):</b></td>
+                <td><input type="password" name="pass" size="30" maxlength="16"></td>
+            </tr>
+            <tr>
+                <td><b>Напрям підготовки (RADIO):</b></td>
+                <td>
+                    <input type="radio" name="direction" value="web" checked> Вебпрограмування<br>
+                    <input type="radio" name="direction" value="gamedev"> Розробка ігор та 3D-моделювання<br>
+                    <input type="radio" name="direction" value="media"> Відеомонтаж та постпродакшн
+                </td>
+            </tr>
+            <tr>
+                <td><b>Володіння інструментами (CHECKBOX):</b></td>
+                <td>
+                    <input type="checkbox" name="tool1" value="html" checked> HTML / CSS<br>
+                    <input type="checkbox" name="tool2" value="csharp" checked> C# / Java<br>
+                    <input type="checkbox" name="tool3" value="mysql"> MySQL<br>
+                    <input type="checkbox" name="tool4" value="blender"> Blender / DaVinci Resolve
+                </td>
+            </tr>
+            <tr>
+                <td><b>Курс навчання (SELECT):</b></td>
+                <td>
+                    <select name="course" size="1">
+                        <option value="1">1 курс</option>
+                        <option value="2">2 курс</option>
+                        <option value="3" selected>3 курс (група 303-ТН)</option>
+                        <option value="4">4 курс</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td><b>Короткий опис проєкту (TEXTAREA):</b></td>
+                <td>
+                    <textarea name="project_info" rows="4" cols="40" wrap="virtual">Розробка вебзастосунку для обліку результатів змагань.</textarea>
+                </td>
+            </tr>
+            <tr>
+                <td><b>Прикріпити архів проєкту (FILE):</b></td>
+                <td><input type="file" name="project_file" size="35"></td>
+            </tr>
+            <tr>
+                <td colspan="2" align="center">
+                    <input type="button" name="check_date" value="Перевірити поточну дату" onclick="alert(Date());">
+                    <input type="reset" name="clear_btn" value="Очистити поля">
+                    <input type="submit" name="send_btn" value="Зареєструвати заявку">
+                </td>
+            </tr>
+        </table>
+    </form>
+</body>
+</html>

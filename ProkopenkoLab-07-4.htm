@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Лабораторна робота №7 — Самостійне завдання 3 (Замовлення товару)</title>
+</head>
+<body bgcolor="#F7F9FC">
+    <h2>Самостійне завдання 3. Форма для оформлення замовлення на товар</h2>
+
+    <form action="ProkopenkoLab-07-5.htm" target="_blank">
+        <table border="1" cellpadding="8" cellspacing="0" bgcolor="#FFFFFF" width="600">
+            <tr>
+                <td colspan="2" align="center" bgcolor="#DCE8F5">
+                    <b>Бланк замовлення комп'ютерних комплектуючих та периферії</b>
+                </td>
+            </tr>
+            <tr>
+                <td width="250"><b>Номер банківського рахунку:</b></td>
+                <td><input type="text" name="bank_account" size="34" maxlength="29"></td>
+            </tr>
+            <tr>
+                <td><b>Особистий номер користувача:</b></td>
+                <td><input type="text" name="user_id" size="20" maxlength="12"></td>
+            </tr>
+            <tr>
+                <td valign="top"><b>Оберіть товари зі списку</b><br>(утримуйте Ctrl для вибору декількох):</td>
+                <td>
+                    <select name="products" size="6" multiple>
+                        <option value="ssd_1tb">Накопичувач SSD M.2 NVMe 1 ТБ</option>
+                        <option value="ram_16gb">Оперативна пам'ять DDR4 16 ГБ (3200 МГц)</option>
+                        <option value="keyboard_he">Механічна магнітна клавіатура 65%</option>
+                        <option value="mouse_gaming">Ігрова оптична миша (8000 Гц)</option>
+                        <option value="headphones">Дротові студійні навушники</option>
+                        <option value="monitor_144">Монітор 23.8" IPS 144 Гц</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td><b>Вид оплати:</b></td>
+                <td>
+                    <input type="radio" name="payment_type" value="cash" checked> Готівковий розрахунок<br>
+                    <input type="radio" name="payment_type" value="cashless"> Безготівковий розрахунок
+                </td>
+            </tr>
+            <tr>
+                <td><b>Додаткова інформація при відповіді:</b></td>
+                <td>
+                    <input type="checkbox" name="info_balance" value="yes"> Дані про залишки на рахунку<br>
+                    <input type="checkbox" name="info_payments" value="yes"> Список останніх виплат по рахунку
+                </td>
+            </tr>
+            <tr>
+                <td valign="top"><b>Довільні коментарі до замовлення:</b></td>
+                <td>
+                    <textarea name="comments" rows="4" cols="40" wrap="virtual"></textarea>
+                </td>
+            </tr>
+            <tr>
+                <td colspan="2" align="center">
+                    <input type="submit" value="Оформити замовлення">
+                    <input type="reset" value="Скинути дані">
+                </td>
+            </tr>
+        </table>
+    </form>
+</body>
+</html>
